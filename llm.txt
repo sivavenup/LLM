@@ -1,0 +1,48 @@
+What is an LLM?
+
+LLM stands for Large Language Model. It is a type of advanced mathematical model designed to understand and generate human-like language.
+
+
+
+Are LLMs Open Source?
+
+Yes, there are many open-source LLMs available today, such as LLaMA, Mistral, Falcon, and BLOOM.
+Using these models, we can build applications similar to ChatGPT or Google Gemini.
+
+
+
+What Do We Need to Build an LLM?
+
+To train or fine-tune an LLM, you need:
+
+	• Massive amounts of data (text from books, websites, etc.)
+	• High computational power (GPUs/TPUs or large-scale cloud infrastructure)
+
+
+
+Underlying Architecture
+
+The foundation of LLMs is the Transformer architecture, introduced by Google in the paper “Attention Is All You Need” when developing models like BERT.
+This architecture revolutionized NLP by enabling models to handle long-range dependencies using self-attention mechanisms.
+
+
+
+What Does an LLM Do?
+
+The primary objective of an LLM is next-token prediction.
+Given a sequence of tokens, the model predicts the most likely next token, which allows it to generate coherent text, answer questions, translate languages, and much more.
+
+
+
+What is a Token?
+
+A token is a small piece of text—often a word, sub-word, or character—that the model processes. For example:
+
+	• The word “ChatGPT” might be split into tokens like “Chat” and “GPT”.
+	• Models don’t work on raw text but on these tokenized units.
+
+Below url give info how many nymber tokens/tokenid will generate for text you provided text
+
+https://huggingface.co/spaces/Xenova/the-tokenizer-playground
+
+https://huggingface.co/spaces/m-ric/beam_search_visualizer
